@@ -5,7 +5,7 @@
     "category": "curated-skill-index",
     "observed_stars": "15",
     "observed_forks": "1",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Bilingual paper research skill index across the publication workflow",
     "stages": [
       "ideas",
@@ -25,9 +25,9 @@
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "category": "paper-writing",
-    "observed_stars": "267.2k",
-    "observed_forks": "60.7k",
-    "date_checked": "2026-11-30",
+    "observed_stars": "268.9k",
+    "observed_forks": "61.3k",
+    "date_checked": "2026-12-07",
     "best_for": "Research paper writing skill inside a large agent framework",
     "stages": [
       "writing",
@@ -45,7 +45,7 @@
     "category": "full-cycle",
     "observed_stars": "15.1k",
     "observed_forks": "2.1k",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Automated scientific discovery loop",
     "stages": [
       "ideas",
@@ -61,7 +61,7 @@
     "category": "full-cycle",
     "observed_stars": "15.0k",
     "observed_forks": "1.7k",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "End-to-end idea-to-paper automation",
     "stages": [
       "ideas",
@@ -79,9 +79,9 @@
     "name": "openags/paper-search-mcp",
     "url": "https://github.com/openags/paper-search-mcp",
     "category": "literature",
-    "observed_stars": "3.2k",
-    "observed_forks": "313",
-    "date_checked": "2026-11-30",
+    "observed_stars": "3.3k",
+    "observed_forks": "316",
+    "date_checked": "2026-12-07",
     "best_for": "Academic paper search and download through MCP",
     "stages": [
       "literature",
@@ -93,9 +93,9 @@
     "name": "federicodeponte/opendraft",
     "url": "https://github.com/federicodeponte/opendraft",
     "category": "paper-writing",
-    "observed_stars": "548",
-    "observed_forks": "91",
-    "date_checked": "2026-11-30",
+    "observed_stars": "554",
+    "observed_forks": "93",
+    "date_checked": "2026-12-07",
     "best_for": "Long-form thesis and research draft generation",
     "stages": [
       "literature",
@@ -113,7 +113,7 @@
     "category": "review",
     "observed_stars": "160",
     "observed_forks": "26",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "AI-assisted meta-review",
     "stages": [
       "review"
@@ -126,7 +126,7 @@
     "category": "reading-list",
     "observed_stars": "182",
     "observed_forks": "14",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Reading list on AI Scientist and Robot Scientist literature",
     "stages": [
       "literature"
@@ -139,7 +139,7 @@
     "category": "literature",
     "observed_stars": "87",
     "observed_forks": "10",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Local literature database using OpenAlex",
     "stages": [
       "literature",
@@ -152,9 +152,9 @@
     "name": "Technion-Kishony-lab/data-to-paper",
     "url": "https://github.com/Technion-Kishony-lab/data-to-paper",
     "category": "full-cycle",
-    "observed_stars": "836",
+    "observed_stars": "835",
     "observed_forks": "95",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Backward-traceable research from raw data to paper",
     "stages": [
       "ideas",
@@ -172,7 +172,7 @@
     "category": "full-cycle",
     "observed_stars": "1.5k",
     "observed_forks": "139",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Long-horizon autonomous scientific discovery",
     "stages": [
       "ideas",
@@ -187,9 +187,9 @@
     "name": "jataware/open-coscientist",
     "url": "https://github.com/jataware/open-coscientist",
     "category": "hypothesis",
-    "observed_stars": "72",
+    "observed_stars": "73",
     "observed_forks": "12",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Hypothesis generation, review, ranking, and evolution",
     "stages": [
       "ideas",
@@ -205,7 +205,7 @@
     "category": "research-assistant",
     "observed_stars": "139",
     "observed_forks": "13",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Self-hosted research assistant with LaTeX and Overleaf workflows",
     "stages": [
       "literature",
@@ -219,9 +219,9 @@
     "name": "mlnjsh/ai-research-radar",
     "url": "https://github.com/mlnjsh/ai-research-radar",
     "category": "research-radar",
-    "observed_stars": "12",
+    "observed_stars": "13",
     "observed_forks": "2",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Self-updating arXiv tracker and trend monitor",
     "stages": [
       "literature",
@@ -235,9 +235,9 @@
     "name": "tarun7r/deep-research-agent",
     "url": "https://github.com/tarun7r/deep-research-agent",
     "category": "deep-research",
-    "observed_stars": "192",
+    "observed_stars": "193",
     "observed_forks": "34",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Citation-backed research reports with credibility scoring",
     "stages": [
       "planning",
@@ -254,7 +254,7 @@
     "category": "citation",
     "observed_stars": "27",
     "observed_forks": "5",
-    "date_checked": "2026-11-30",
+    "date_checked": "2026-12-07",
     "best_for": "Citation generation and LaTeX cite insertion",
     "stages": [
       "citation",
@@ -267,9 +267,9 @@
     "name": "markrussinovich/refchecker",
     "url": "https://github.com/markrussinovich/refchecker",
     "category": "citation",
-    "observed_stars": "582",
-    "observed_forks": "67",
-    "date_checked": "2026-11-30",
+    "observed_stars": "589",
+    "observed_forks": "68",
+    "date_checked": "2026-12-07",
     "best_for": "Reference validation",
     "stages": [
       "citation-verification",
