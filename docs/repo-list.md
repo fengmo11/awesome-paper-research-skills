@@ -21,3 +21,4 @@ Generated from `data/projects.json`.
 | [tarun7r/deep-research-agent](https://github.com/tarun7r/deep-research-agent) | deep-research | 193 stars / 34 forks | Citation-backed research reports with credibility scoring | planning, web-search, synthesis, report-writing, credibility-scoring |
 | [sypsyp97/AutoCitation](https://github.com/sypsyp97/AutoCitation) | citation | 27 stars / 5 forks | Citation generation and LaTeX cite insertion | citation, bibtex, latex |
 | [markrussinovich/refchecker](https://github.com/markrussinovich/refchecker) | citation | 589 stars / 68 forks | Reference validation | citation-verification, bibliography-check |
+| [hungryangel/claude-paper-setup](https://github.com/hungryangel/claude-paper-setup) | paper-writing | 8 stars / 3 forks | Manuscript workspace setup with written citation-check, journal-formatting and reviewer-response procedures for Claude Code | literature, citations, citation-verification, writing, revision, submission |
