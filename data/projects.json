@@ -276,5 +276,23 @@
       "bibliography-check"
     ],
     "notes": "Useful as a pre-submission reference QA gate."
+  },
+  {
+    "name": "hungryangel/claude-paper-setup",
+    "url": "https://github.com/hungryangel/claude-paper-setup",
+    "category": "paper-writing",
+    "observed_stars": "8",
+    "observed_forks": "3",
+    "date_checked": "2026-12-09",
+    "best_for": "Manuscript workspace setup with written citation-check, journal-formatting and reviewer-response procedures for Claude Code",
+    "stages": [
+      "literature",
+      "citations",
+      "citation-verification",
+      "writing",
+      "revision",
+      "submission"
+    ],
+    "notes": "Text-only skill pack (MIT, Markdown, no scripts). Requires Claude Code, which is paid separately. Instructions in EN/KO/JA/ZH. Keeps a metadata match separate from a check of the quoted passage and page, and leaves unconfirmed items marked for the author. Documented procedure with no published accuracy measurement; the documented Zotero connection has not been verified against a live library."
   }
 ]
