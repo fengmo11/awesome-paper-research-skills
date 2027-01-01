@@ -21,3 +21,4 @@ Generated from `data/projects.json`.
 | [tarun7r/deep-research-agent](https://github.com/tarun7r/deep-research-agent) | deep-research | 193 stars / 34 forks | Citation-backed research reports with credibility scoring | planning, web-search, synthesis, report-writing, credibility-scoring |
 | [sypsyp97/AutoCitation](https://github.com/sypsyp97/AutoCitation) | citation | 27 stars / 5 forks | Citation generation and LaTeX cite insertion | citation, bibtex, latex |
 | [markrussinovich/refchecker](https://github.com/markrussinovich/refchecker) | citation | 607 stars / 75 forks | Reference validation | citation-verification, bibliography-check |
+| [forrestsweet/citeproof](https://github.com/forrestsweet/citeproof) | citation | 0 stars / 0 forks | Conservative citation evidence checks for Markdown sources | citation-verification, source-metadata, quote-checking |
