@@ -276,5 +276,20 @@
       "bibliography-check"
     ],
     "notes": "Useful as a pre-submission reference QA gate."
+  },
+  {
+    "name": "forrestsweet/citeproof",
+    "url": "https://github.com/forrestsweet/citeproof",
+    "category": "citation",
+    "observed_stars": "0",
+    "observed_forks": "0",
+    "date_checked": "2027-01-01",
+    "best_for": "Conservative citation evidence checks for Markdown sources",
+    "stages": [
+      "citation-verification",
+      "source-metadata",
+      "quote-checking"
+    ],
+    "notes": "MIT-licensed, dependency-free Python CLI and Agent Skill (Python 3.10+). Small initial project with no adoption data yet; developed with OpenAI Codex assistance."
   }
 ]

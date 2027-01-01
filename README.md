@@ -391,6 +391,7 @@ The map follows the full paper publication workflow:
 - [jkitchin/litdb](https://github.com/jkitchin/litdb) - OpenAlex-backed literature database for local search, citation sorting, BibTeX extraction, and related paper discovery.
 - [sypsyp97/AutoCitation](https://github.com/sypsyp97/AutoCitation) - Citation and BibTeX assistant with arXiv/CrossRef lookup and LaTeX cite insertion.
 - [markrussinovich/refchecker](https://github.com/markrussinovich/refchecker) - Reference checker for academic citations and bibliography validation.
+- [forrestsweet/citeproof](https://github.com/forrestsweet/citeproof) - Dependency-free Python CLI and Agent Skill for extracting Markdown citations and conservatively checking HTTP, DOI/Crossref, arXiv, and quoted-link evidence. This is a small initial project; OpenAI Codex assisted its development.
 
 ### Review, Quality, and Research Radar
 
